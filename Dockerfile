@@ -1,11 +1,10 @@
-
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.authors="Netstack GmbH"
 LABEL org.opencontainers.image.description="Alpine Linux with OpenJDK 25 Runtime"
 LABEL org.opencontainers.image.source="https://github.com/NetstackDE/docker-alpine-java25-jre"
 
-ENV JAVA_HOME=/usr/lib/jvm/java-17-openjdk
+ENV JAVA_HOME=/usr/lib/jvm/java-25-openjdk
 ENV PATH="${JAVA_HOME}/bin:${PATH}"
 
 # Update OS packages and install Java runtime
